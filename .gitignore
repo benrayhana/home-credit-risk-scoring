@@ -1,0 +1,23 @@
+# Data: all CSV files (Kaggle data is not redistributed; see README)
+*.csv
+*.zip
+
+# macOS
+.DS_Store
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Virtual environments and local config
+.venv/
+venv/
+env/
+.env
+
+# Editor and temporary files
+.idea/
+.vscode/
+*.log
+*.tmp
